@@ -26,7 +26,7 @@ services:
   # files once; it never overwrites them afterwards, so edits survive restarts
   # and updates.
   init:
-    image: ghcr.io/lampac-nextgen/lampac:1.91.1@sha256:302f48b23f2e558d86807d717a027771259ba765b11a9b235d145fbff62ab484
+    image: ghcr.io/lampac-nextgen/lampac:1.92.0@sha256:0ccd2f9f514f04b3376a39f9dd89ab5d0c6badab797cf3e289d6d0fcb0416454
     entrypoint: ["/bin/sh", "-c"]
     user: "0:0"
     restart: "no"
@@ -56,7 +56,7 @@ services:
         echo "Lampac config ready"
 
   lampac:
-    image: ghcr.io/lampac-nextgen/lampac:1.91.1@sha256:302f48b23f2e558d86807d717a027771259ba765b11a9b235d145fbff62ab484
+    image: ghcr.io/lampac-nextgen/lampac:1.92.0@sha256:0ccd2f9f514f04b3376a39f9dd89ab5d0c6badab797cf3e289d6d0fcb0416454
     restart: unless-stopped
     stop_grace_period: 30s
     # Chromium (Playwright) uses shared memory heavily; the 64 MB default is not
