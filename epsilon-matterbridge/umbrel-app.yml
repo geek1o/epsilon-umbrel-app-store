@@ -1,7 +1,7 @@
 manifestVersion: 1
 id: epsilon-matterbridge
 name: Matterbridge
-version: "3.11.5-1"
+version: "3.11.6-1"
 tagline: Matter bridge and plugin manager for your smart home
 icon: https://raw.githubusercontent.com/Luligu/matterbridge/main/apps/frontend/public/matterbridge.svg
 category: networking
@@ -19,9 +19,9 @@ description: >-
   be available on your local network. After installation, open the web interface
   to install plugins and commission the bridge with your Matter controller.
 releaseNotes: >-
-  Updates matter.js to 0.18.1 and improves thermostat preset handling.
-  The mDNS and CoAP monitor CLI options now use kebab-case.
-  https://github.com/Luligu/matterbridge/releases/tag/3.11.5
+  Adds the Time Synchronization client for cameras and improves CoAP
+  and mDNS handling. Full upstream release notes:
+  https://github.com/Luligu/matterbridge/releases/tag/3.11.6
 
 developer: Luligu
 website: https://matterbridge.io
