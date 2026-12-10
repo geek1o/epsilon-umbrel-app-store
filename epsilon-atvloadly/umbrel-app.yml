@@ -2,7 +2,7 @@ manifestVersion: 1
 id: epsilon-atvloadly
 category: developer
 name: atvloadly
-version: "0.8.8"
+version: "0.8.9"
 tagline: Sideload and refresh apps on Apple TV
 icon: https://raw.githubusercontent.com/bitxeno/atvloadly/v0.6.2/doc/preview/logo.png
 description: >-
@@ -20,8 +20,8 @@ description: >-
 
   Umbrel authentication protects the web interface. Device discovery requires access to the host system D-Bus and Avahi sockets, and upstream requires unconfined seccomp. This package does not enable privileged mode, host networking, or Docker socket access.
 releaseNotes: >-
-  Fixes detection of on-link LAN devices outside RFC 1918 ranges and uses the selected endpoint for the AFC preflight check.
-  https://github.com/bitxeno/atvloadly/releases/tag/v0.8.8
+  Shows App ID usage and the remaining allowance, adds French and Italian translations, and fixes discovery and refresh scheduling.
+  https://github.com/bitxeno/atvloadly/releases/tag/v0.8.9
 
 developer: bitxeno
 website: https://github.com/bitxeno/atvloadly

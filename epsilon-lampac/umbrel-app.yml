@@ -2,7 +2,7 @@ manifestVersion: 1
 id: epsilon-lampac
 category: media
 name: Lampac
-version: "1.92.0"
+version: "1.93.2"
 tagline: Media aggregator server for the Lampa client
 icon: https://raw.githubusercontent.com/lampac-nextgen/lampac/main/docs/assets/logo-mark.png
 description: >-
@@ -33,8 +33,8 @@ description: >-
   ExternalBind); enable them by their manifest.json as described in the
   project documentation.
 releaseNotes: >-
-  Updates .NET dependencies and the SBOM generation action. Full upstream changelog:
-  https://github.com/lampac-nextgen/lampac/compare/1.91.1...1.92.0
+  Fixes Gencit playback when playlist lookup returns no result.
+  https://github.com/lampac-nextgen/lampac/releases/tag/1.93.2
 developer: Lampac NextGen
 website: https://lampac.dev
 dependencies: []

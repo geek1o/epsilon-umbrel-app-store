@@ -59,7 +59,7 @@ services:
       retries: 3
       start_period: 10s
   newt:
-    image: fosrl/newt:1.21.0@sha256:f73152e6397df90f399878ed980405e4c4d22cb69d241cb5fb14f8a3b129c84f
+    image: fosrl/newt:1.22.1@sha256:477f1929fc9e2c7180e776d16b0c6b69a6603e5fadf07035ff09e9fa69680a06
     restart: on-failure
     user: "1000:1000"
     stop_grace_period: 20s
