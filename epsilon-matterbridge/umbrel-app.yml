@@ -1,7 +1,7 @@
 manifestVersion: 1
 id: epsilon-matterbridge
 name: Matterbridge
-version: "3.11.6-1"
+version: "3.11.7-1"
 tagline: Matter bridge and plugin manager for your smart home
 icon: https://raw.githubusercontent.com/Luligu/matterbridge/main/apps/frontend/public/matterbridge.svg
 category: networking
@@ -19,9 +19,8 @@ description: >-
   be available on your local network. After installation, open the web interface
   to install plugins and commission the bridge with your Matter controller.
 releaseNotes: >-
-  Adds the Time Synchronization client for cameras and improves CoAP
-  and mDNS handling. Full upstream release notes:
-  https://github.com/Luligu/matterbridge/releases/tag/3.11.6
+  Fixes color-control transitions and adds automatic smoke and CO alarm events.
+  https://github.com/Luligu/matterbridge/releases/tag/3.11.7
 
 developer: Luligu
 website: https://matterbridge.io
