@@ -2,7 +2,7 @@ manifestVersion: 1
 id: epsilon-atvloadly
 category: developer
 name: atvloadly
-version: "0.9.0"
+version: "0.9.1"
 tagline: Sideload and refresh apps on Apple TV
 icon: https://raw.githubusercontent.com/bitxeno/atvloadly/v0.6.2/doc/preview/logo.png
 description: >-
@@ -20,8 +20,8 @@ description: >-
 
   Umbrel authentication protects the web interface. Device discovery requires access to the host system D-Bus and Avahi sockets, and upstream requires unconfined seccomp. This package does not enable privileged mode, host networking, or Docker socket access.
 releaseNotes: >-
-  Adds Apple ID nicknames and Arabic localization, and improves discovery cancellation and reconnection.
-  https://github.com/bitxeno/atvloadly/releases/tag/v0.9.0
+  Adds a paginated install history viewer, app data backup and restore, German localization, and options to disable /mcp or require a token.
+  https://github.com/bitxeno/atvloadly/releases/tag/v0.9.1
 
 developer: bitxeno
 website: https://github.com/bitxeno/atvloadly

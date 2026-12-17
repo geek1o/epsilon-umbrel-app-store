@@ -7,7 +7,7 @@ services:
       APP_PORT: 80
 
   server:
-    image: ghcr.io/bitxeno/atvloadly:v0.9.0@sha256:b85f8a9be2a1a4e381cda7adf99697534f6819d06908322fb61feb1d3b9b207b
+    image: ghcr.io/bitxeno/atvloadly:v0.9.1@sha256:0e0ea13d3740b9a5be9d2947b2eb954adc392d157dcc8dbfe9eec604f0324caa
     restart: on-failure
     stop_grace_period: 30s
     security_opt:
