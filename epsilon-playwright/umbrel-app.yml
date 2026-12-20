@@ -1,7 +1,7 @@
 manifestVersion: 1
 id: epsilon-playwright
 name: Playwright
-version: "0.0.87"
+version: "0.0.88"
 tagline: Remote browser automation with Playwright MCP
 icon: https://playwright.dev/img/playwright-logo.svg
 category: developer
@@ -20,8 +20,8 @@ description: >-
   Because the proxy forwards the public host name, the built-in host check is
   disabled, so the endpoint must never be published to the internet.
 releaseNotes: >-
-  Adds snapshot change summaries and optional automatic resumption of named extension sessions.
-  https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87
+  Improves session isolation and crash recovery, separates HTTP client output directories, and bounds retained request and event history.
+  https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88
 
 developer: Microsoft
 website: https://playwright.dev

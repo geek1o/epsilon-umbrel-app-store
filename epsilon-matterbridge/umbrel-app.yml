@@ -1,7 +1,7 @@
 manifestVersion: 1
 id: epsilon-matterbridge
 name: Matterbridge
-version: "3.11.7-1"
+version: "3.11.8-1"
 tagline: Matter bridge and plugin manager for your smart home
 icon: https://raw.githubusercontent.com/Luligu/matterbridge/main/apps/frontend/public/matterbridge.svg
 category: networking
@@ -19,8 +19,8 @@ description: >-
   be available on your local network. After installation, open the web interface
   to install plugins and commission the bridge with your Matter controller.
 releaseNotes: >-
-  Fixes color-control transitions and adds automatic smoke and CO alarm events.
-  https://github.com/Luligu/matterbridge/releases/tag/3.11.7
+  Updates matter.js to 0.18.2, improves multicast interface recovery, and fixes startup behavior for Matter devices.
+  https://github.com/Luligu/matterbridge/releases/tag/3.11.8
 
 developer: Luligu
 website: https://matterbridge.io

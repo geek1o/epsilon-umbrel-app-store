@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
 
   ui:
-    image: python:3.13.18-alpine3.25@sha256:8451adc2cf05f2fb0c76ef80e3a9f9b6866b1d20137f6d39e9dc955c41cb7f56
+    image: python:3.13.18-alpine3.25@sha256:2dafa4c95926379dcc636436837cce19e084c7c42cf65f141e011529febca06e
     restart: on-failure
     user: "1000:1000"
     command: ["python", "/bundle/ui.py"]

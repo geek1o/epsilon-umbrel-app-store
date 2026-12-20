@@ -2,7 +2,7 @@ manifestVersion: 1
 id: epsilon-aliasarr
 category: media
 name: Aliasarr
-version: "3.7.0"
+version: "4.0.1"
 tagline: Manage movies, TV series, and anime
 icon: https://raw.githubusercontent.com/geek1o/epsilon-umbrel-app-store/main/epsilon-aliasarr/logo.svg
 description: >-
@@ -19,7 +19,9 @@ description: >-
 
 
   Umbrel protects the web interface with your Umbrel account. If you enable Aliasarr's own authentication and want a second login prompt, also disable passwordless access from local and private addresses in Aliasarr. Keep Aliasarr's built-in HTTPS disabled because Umbrel provides the application proxy.
-releaseNotes: ""
+releaseNotes: >-
+  Updates dependencies and the Docker publication pipeline, adds a container health check, and refreshes the documentation for 4.0.
+  https://github.com/lQwestl/aliasarr/releases/tag/v4.0.1
 
 developer: lQwestl
 website: https://github.com/lQwestl/aliasarr
@@ -29,9 +31,9 @@ support: https://github.com/lQwestl/aliasarr/issues
 
 port: 8990
 gallery:
-  - https://raw.githubusercontent.com/lQwestl/aliasarr/v3.7.0/docs/screenshots/01_dashboard.jpg
-  - https://raw.githubusercontent.com/lQwestl/aliasarr/v3.7.0/docs/screenshots/02_library_grid.jpg
-  - https://raw.githubusercontent.com/lQwestl/aliasarr/v3.7.0/docs/screenshots/09_activity_queue.jpg
+  - https://raw.githubusercontent.com/lQwestl/aliasarr/v4.0.1/docs/screenshots/01_dashboard.jpg
+  - https://raw.githubusercontent.com/lQwestl/aliasarr/v4.0.1/docs/screenshots/02_library_grid.jpg
+  - https://raw.githubusercontent.com/lQwestl/aliasarr/v4.0.1/docs/screenshots/09_activity_queue.jpg
 path: ""
 
 defaultUsername: ""
