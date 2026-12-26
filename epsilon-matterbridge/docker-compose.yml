@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
   matterbridge:
-    image: luligu/matterbridge:3.11.8@sha256:c56ea920a37ff9091c7298af98382650df939c6440cf2ada2d00448911996551
+    image: luligu/matterbridge:3.11.9@sha256:5fc84cb02454eebae39ea39e87055d2f2b263f1563afbf29239a7b9c1bdcc48e
     # Matter commissioning and mDNS require direct host networking. umbrelOS
     # LAN ingress serves the manifest port itself; do not add app_proxy here.
     network_mode: host
