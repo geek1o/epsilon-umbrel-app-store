@@ -1,7 +1,7 @@
 manifestVersion: 1
 id: epsilon-home-assistant-matter-hub
 name: Home Assistant Matter Hub
-version: "2.1.2"
+version: "2.2.0"
 tagline: Expose Home Assistant devices to Matter controllers
 icon: https://raw.githubusercontent.com/RiDDiX/home-assistant-matter-hub/main/packages/frontend/public/hamh-logo.svg
 category: automation
@@ -28,8 +28,8 @@ description: >-
   http://homeassistant.local:8123. The default URL points to Home Assistant on
   this Umbrel at http://umbrel.local:8123.
 releaseNotes: >-
-  Fixes Home Assistant ingress so it does not prompt for the separate login configured in Settings.
-  https://github.com/RiDDiX/home-assistant-matter-hub/releases/tag/v2.1.2
+  Changes how backup restores handle entity mappings, fixes flow sensor units and adds custom robot-vacuum areas. Review the upstream upgrade notes before updating.
+  https://github.com/RiDDiX/home-assistant-matter-hub/releases/tag/v2.2.0
 
 developer: RiDDiX
 website: https://riddix.github.io/home-assistant-matter-hub
