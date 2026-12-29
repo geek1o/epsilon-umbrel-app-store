@@ -27,7 +27,7 @@ services:
       start_period: 10s
 
   docker_socket_proxy:
-    image: ghcr.io/linuxserver/socket-proxy:3.4.10-r0-ls110@sha256:3089d0e7650e5dc15c1188c4a76424c6b940a99d3023cc1454c975d329e7cccd
+    image: ghcr.io/linuxserver/socket-proxy:3.4.11-r0-ls111@sha256:82cd81286ce9b7378d33ed21163fab119dbd36682d165a9e6eff4355ab5fde59
     restart: on-failure
     read_only: true
     network_mode: none
@@ -59,7 +59,7 @@ services:
       retries: 3
       start_period: 10s
   newt:
-    image: fosrl/newt:1.22.2@sha256:811c1b8c383f344b60e9a264bcc4b087496de9b4a56637e7fc78e3b43c587f34
+    image: fosrl/newt:1.23.0@sha256:15e689ad40b9cfea2794430303805b6019ffe946e8be836945b5adb5082dbc56
     restart: on-failure
     user: "1000:1000"
     stop_grace_period: 20s

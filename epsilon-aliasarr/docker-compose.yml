@@ -7,7 +7,7 @@ services:
       APP_PORT: 8989
 
   server:
-    image: ghcr.io/lqwestl/aliasarr:v4.0.1@sha256:5203bdb413b8bbc4daed8266545d203861c2deec9dc3a3c633adad18abf9f6ce
+    image: ghcr.io/lqwestl/aliasarr:v4.1.0@sha256:9d82ee6ad54268ec9c3605d9745c49567d9a0db6845a4f6da45fa2b278828e43
     restart: on-failure
     stop_grace_period: 30s
     environment:
