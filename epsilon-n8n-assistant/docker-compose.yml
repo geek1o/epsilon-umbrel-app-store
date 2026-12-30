@@ -19,7 +19,7 @@ services:
       APP_PORT: 8080
 
   sandbox-certs:
-    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.20.0@sha256:7a94255f7438e3ad012284336d19ee37e376c049b099136976d4e00134dd7cf7
+    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.21.0@sha256:a2cbfee02b8f1f31106488d31af00259d9fe14794371308010377502acb3bdaf
     restart: on-failure
     user: '0:0'
     entrypoint: ['sh', '-c']
@@ -34,7 +34,7 @@ services:
       - ${APP_DATA_DIR}/tls:/tls
 
   sandbox-api:
-    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.20.0@sha256:7a94255f7438e3ad012284336d19ee37e376c049b099136976d4e00134dd7cf7
+    image: ghcr.io/n8n-io/n8n-sandbox-service-api:1.21.0@sha256:a2cbfee02b8f1f31106488d31af00259d9fe14794371308010377502acb3bdaf
     restart: on-failure
     depends_on:
       - sandbox-certs
@@ -63,7 +63,7 @@ services:
     # n8n reaches this container by its Umbrel main-network name.
 
   sandbox-runner-1:
-    image: ghcr.io/n8n-io/n8n-sandbox-service-runner-dind:1.20.0@sha256:6700afedf9ef37504fdcdbc478055906645acd0ec9f4094b00f20e5f7b1227ab
+    image: ghcr.io/n8n-io/n8n-sandbox-service-runner-dind:1.21.0@sha256:2b3f8703d0d9c3d6cd54aad93c50a94eef767bbf557c76594c6eff55c7685242
     # Required by the upstream n8n sandbox design: Docker-in-Docker.
     privileged: true
     restart: on-failure
@@ -75,7 +75,7 @@ services:
       SANDBOX_RUNNER_CONTROL_GRPC_LISTEN_ADDR: ':9091'
       SANDBOX_RUNNER_CONTROL_GRPC_ADVERTISE_ADDR: sandbox-runner-1:9091
       SANDBOX_RUNNER_ID: runner-1
-      SANDBOX_RUNNER_DOCKER_SANDBOX_IMAGE: ghcr.io/n8n-io/n8n-sandbox-service-sandbox:1.20.0@sha256:7329399137fe8e7e2b7ad88bb29d7a2b3e176cf6872edc8236b29390b4bb98f2
+      SANDBOX_RUNNER_DOCKER_SANDBOX_IMAGE: ghcr.io/n8n-io/n8n-sandbox-service-sandbox:1.21.0@sha256:01995df50e031462d415ac54315a283ac873b23157fbec65c7f13faffca4dd4a
       SANDBOX_RUNNER_REGISTRATION_TOKEN: 3a5ecae8c24580fee12c5d08289330cf5808af50606dedee
       SANDBOX_RUNNER_API_KEYS: 6d9e6667ce85e484f0b967d2ace97fb7d9c821e03fbd2756
       SANDBOX_RUNNER_REGISTRATION_GRPC_CA_FILE: /tls/runner/ca.crt
@@ -90,7 +90,7 @@ services:
     # Never expose this container's ports — it runs privileged Docker-in-Docker.
 
   searxng:
-    image: ghcr.io/searxng/searxng:2026.12.29-520f91eae@sha256:3acf92d20ca26cbeb1763c996aab1d231721b33bd7b2ff46320609b880edc9f6
+    image: ghcr.io/searxng/searxng:2026.12.29-66aa12c6f@sha256:98cd9865379b7e9140baffe5f2f6682a707ace5360c1f8dc4b47ae94f3790fa8
     restart: on-failure
     depends_on:
       - searxng-init
